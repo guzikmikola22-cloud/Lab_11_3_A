@@ -1,0 +1,5 @@
+﻿  Lab_11_3_A.cpp
+C:\Student\Lab_11_3_A\Lab_11_3_A\Lab_11_3_A.cpp(161,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Student\Lab_11_3_A\Lab_11_3_A\Lab_11_3_A.cpp(189,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Student\Lab_11_3_A\Lab_11_3_A\Lab_11_3_A.cpp(267,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Lab_11_3_A.vcxproj -> C:\Student\Lab_11_3_A\x64\Debug\Lab_11_3_A.exe

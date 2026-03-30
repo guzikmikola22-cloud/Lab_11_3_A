@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\Lab_11_3_A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11A8D8A4-5798-4B47-8E4A-1DC5D8F583EA}|UnitTest_11_3_A\\UnitTest_11_3_A.vcxproj|C:\\Student\\Lab_11_3_A\\UnitTest_11_3_A\\UnitTest_11_3_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11A8D8A4-5798-4B47-8E4A-1DC5D8F583EA}|UnitTest_11_3_A\\UnitTest_11_3_A.vcxproj|solutionrelative:UnitTest_11_3_A\\UnitTest_11_3_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287B0C-E617-41FE-B889-5A9C9BD42139}|Lab_11_3_A\\Lab_11_3_A.vcxproj|C:\\Student\\Lab_11_3_A\\Lab_11_3_A\\Lab_11_3_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0287B0C-E617-41FE-B889-5A9C9BD42139}|Lab_11_3_A\\Lab_11_3_A.vcxproj|solutionrelative:Lab_11_3_A\\Lab_11_3_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest_11_3_A.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_11_3_A\\UnitTest_11_3_A\\UnitTest_11_3_A.cpp",
+              "RelativeDocumentMoniker": "UnitTest_11_3_A\\UnitTest_11_3_A.cpp",
+              "ToolTip": "C:\\Student\\Lab_11_3_A\\UnitTest_11_3_A\\UnitTest_11_3_A.cpp",
+              "RelativeToolTip": "UnitTest_11_3_A\\UnitTest_11_3_A.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-30T02:11:47.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_11_3_A.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_11_3_A\\Lab_11_3_A\\Lab_11_3_A.cpp",
+              "RelativeDocumentMoniker": "Lab_11_3_A\\Lab_11_3_A.cpp",
+              "ToolTip": "C:\\Student\\Lab_11_3_A\\Lab_11_3_A\\Lab_11_3_A.cpp",
+              "RelativeToolTip": "Lab_11_3_A\\Lab_11_3_A.cpp",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAswHIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-30T01:45:22.463Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
